@@ -1,0 +1,7 @@
+Demo script (2-3 minutes):
+1. 0:00-0:07 Title slide showing "Fix4Ever — Service Request & Tracking System (Prototype)"
+2. 0:08-0:35 Show frontend dashboard: create a new request, highlight AI suggested category chip.
+3. 0:36-1:10 Show backend logs (or Postman) where the request is created and category assigned.
+4. 1:11-1:45 Simulate technician status updates (use technician endpoint or Postman) and show realtime changes on dashboard.
+5. 1:46-2:10 Briefly open `backend/src/services/ai.js` and show sample training data to prove originality.
+6. 2:11-2:30 Closing: repo link and run instructions.

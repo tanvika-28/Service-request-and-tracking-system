@@ -1,0 +1,74 @@
+[
+  {
+    "text": "leaking pipe in kitchen, water everywhere",
+    "category": "Plumbing"
+  },
+  {
+    "text": "no hot water from water heater",
+    "category": "Plumbing"
+  },
+  {
+    "text": "water dripping from ceiling",
+    "category": "Plumbing"
+  },
+  {
+    "text": "power socket sparking when plugged in",
+    "category": "Electrical"
+  },
+  {
+    "text": "lights flickering in living room",
+    "category": "Electrical"
+  },
+  {
+    "text": "circuit breaker trips when AC turns on",
+    "category": "Electrical"
+  },
+  {
+    "text": "ac not cooling, compressor running",
+    "category": "AC Repair"
+  },
+  {
+    "text": "split AC making loud noise",
+    "category": "AC Repair"
+  },
+  {
+    "text": "ac remote not responding",
+    "category": "AC Repair"
+  },
+  {
+    "text": "phone screen cracked, touch not responding",
+    "category": "Mobile Repair"
+  },
+  {
+    "text": "battery drains fast and phone heats up",
+    "category": "Mobile Repair"
+  },
+  {
+    "text": "phone camera not focusing",
+    "category": "Mobile Repair"
+  },
+  {
+    "text": "laptop not booting past BIOS",
+    "category": "Laptop Repair"
+  },
+  {
+    "text": "strange beeps on laptop startup",
+    "category": "Laptop Repair"
+  },
+  {
+    "text": "laptop fan loud and system overheating",
+    "category": "Laptop Repair"
+  },
+  {
+    "text": "washing machine not spinning",
+    "category": "Appliance"
+  },
+  {
+    "text": "refrigerator not cooling properly",
+    "category": "Appliance"
+  },
+  {
+    "text": "microwave plate not rotating",
+    "category": "Appliance"
+  }
+]
